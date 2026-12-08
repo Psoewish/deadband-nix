@@ -19,9 +19,18 @@ nix run github:psoewish/deadband-nix
 ## Install via the module (recommended!)
 
 1. Add the flake input
+> [!NOTE]
+> You can follow the main branch to get the current tagged release, or you can follow an older version by following a specific branch.
+> Versioning starts at 0.8.0, and I won't be backporting unless someone wants or needs an older version (please submit a ticket if you do!)
 
+Follow main
 ```nix
 inputs.deadband-nix.url = "github:psoewish/deadband-nix";
+```
+
+Or follow a specific version:
+```nix
+inputs.deadband-nix.url = "github:psoewish/deadband-nix/v0.8.0"
 ```
 
 2. Import the module
